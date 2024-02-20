@@ -60,7 +60,7 @@ Go to the directory `pygomodo/databases/GPCR_templates` and:
 
 `tar -xf hmm_profiles.xz`
 
-`tar --xf pdb_clean_structures.xz`
+`tar -xf pdb_clean_structures.xz`
 
 ## Step 7 - Copy the pygomodo code to python site-packages
 
