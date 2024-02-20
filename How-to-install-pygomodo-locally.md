@@ -20,8 +20,6 @@ or
 
 Download and install:
 
-We recommend compiling rDock as described at: 
-
 https://github.com/CBDD/rDock
 
 :warning: **Warning:** Do not run `make install`! Instead, make a copy of ALL rDock built binaries to your custom directory.
