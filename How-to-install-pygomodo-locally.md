@@ -20,14 +20,11 @@ or
 
 Download and install:
 
-https://rdock.sourceforge.net/installation/
+We recommend compiling rDock as described at: 
 
-or 
+https://github.com/CBDD/rDock
 
-`conda install -c bioconda rdock`
-
-:warning: **Warning:** There might be incompatibilities between hh-suite and rdock if both are installed in the same conda environment. In such cases, it is better to compile one of them from the source code.
-
+:warning: **Warning:** Do not run `make install`! Instead, make a copy of ALL rDock built binaries to your custom directory.
 
 ## Step 4 - Install pdbx
 
